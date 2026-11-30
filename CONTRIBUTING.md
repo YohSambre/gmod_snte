@@ -41,7 +41,7 @@ Open a pull request from your dedicated branch to the main branch. Its descripti
 - **Context and objective:** The problem or need addressed by the change.
 - **Changes:** What was changed and, where relevant, important design decisions.
 - **Validation:** Checks and tests performed, including the glualint result for the relevant Lua files. Clearly mention any checks that could not be performed.
-- **Game version:** The Garry's Mod version used to test the change, as shown in the F10 console. If you could not test it in-game, state that explicitly.
+- **Game version:** Include the version used in the pull request. Command: ``version`` (in the console)
 - **Impact:** Any behavior changes, incompatibilities, or required configuration.
 - **References:** Related issues or discussions, if applicable.
 
